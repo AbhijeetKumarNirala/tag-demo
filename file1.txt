@@ -1,2 +1,3 @@
 this is my project version add features
 bugfix
+finalized features added
